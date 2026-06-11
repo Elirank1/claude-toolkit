@@ -1,11 +1,11 @@
 #!/bin/bash
 
-echo "🤖 Setting up Claude Automation Toolkit repository..."
+echo "Setting up Claude Automation Toolkit repository..."
 
 # Initialize git
 git init
-git config user.email "elirank512@gmail.com"
-git config user.name "Eliran Kadouri"
+git config user.email "your-email@example.com"  # Replace with your email
+git config user.name "Your Name"                  # Replace with your name
 
 # Add all files
 git add .
@@ -29,18 +29,18 @@ Inspired by Ground UP Ventures' OpenClaw toolkit"
 git branch -M main
 
 echo ""
-echo "✅ Repository initialized!"
+echo "Repository initialized!"
 echo ""
-echo "📋 Next steps:"
+echo "Next steps:"
 echo "1. Create new repository on GitHub: https://github.com/new"
-echo "   Name: 'claude-toolkit'"
+echo "   Name: claude-toolkit"
 echo ""
 echo "2. Run:"
-echo "   git remote add origin https://github.com/Elirank1/claude-toolkit.git"
+echo "   git remote add origin https://github.com/YOUR_USERNAME/claude-toolkit.git"
 echo "   git push -u origin main"
 echo ""
 echo "3. Add API keys:"
 echo "   cp .env.example .env"
 echo "   # Edit .env with your keys"
 echo ""
-echo "🎉 Done!"
+echo "Done!"
